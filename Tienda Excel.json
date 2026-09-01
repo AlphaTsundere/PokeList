@@ -1051,6 +1051,12 @@
         "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Manzana Melosa.png",
         "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Manzana Melosa.png[\/img]"
     },
+     {
+        "Nombre del Item": "Tetera",
+        "Tipo del Item": "Evolutivos",
+        "Link Imagen": "https://sig.grumpybumpers.com/host/AlpariusTetera.gif",
+        "Imagen para Inventario": "[img]https://sig.grumpybumpers.com/host/AlpariusTetera.gif[\/img]"
+    },
     {
         "Nombre del Item": "Tetera Rota",
         "Tipo del Item": "Evolutivos",
@@ -1062,6 +1068,12 @@
         "Tipo del Item": "Evolutivos",
         "Link Imagen": "https:\/\/raw.githubusercontent.com\/msikma\/pokesprite\/master\/items\/evo-item\/cracked-pot.png",
         "Imagen para Inventario": "[img]https:\/\/raw.githubusercontent.com\/msikma\/pokesprite\/master\/items\/evo-item\/cracked-pot.png[\/img]"
+    },
+     {
+        "Nombre del Item": "Cuenco",
+        "Tipo del Item": "Evolutivos",
+        "Link Imagen": "https://sig.grumpybumpers.com/host/AlpariusCuenco.gif",
+        "Imagen para Inventario": "[img]https://sig.grumpybumpers.com/host/AlpariusCuenco.gif[\/img]"
     },
     {
         "Nombre del Item": "Cuenco Exquisito",
