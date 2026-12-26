@@ -2571,6 +2571,10 @@
         "Nombre": "Excadrill",
         "Tipo": "Tierra\/Acero"
     },
+            {
+        "Nombre": "Excadrill Mega",
+        "Tipo": "Tierra\/Acero"
+    },
     {
         "Nombre": "Audino",
         "Tipo": "Normal"
@@ -2633,6 +2637,10 @@
     },
     {
         "Nombre": "Scolipede",
+        "Tipo": "Bicho\/Veneno"
+    },
+            {
+        "Nombre": "Scolipede Mega",
         "Tipo": "Bicho\/Veneno"
     },
     {
@@ -2717,6 +2725,10 @@
     },
     {
         "Nombre": "Scrafty",
+        "Tipo": "Siniestro\/Lucha"
+    },
+            {
+        "Nombre": "Scrafty Mega",
         "Tipo": "Siniestro\/Lucha"
     },
     {
@@ -2907,6 +2919,10 @@
         "Nombre": "Eelektross",
         "Tipo": "Electrico"
     },
+            {
+        "Nombre": "Eelektross Mega",
+        "Tipo": "Electrico"
+    },
     {
         "Nombre": "Elgyem",
         "Tipo": "Psiquico"
@@ -2925,6 +2941,10 @@
     },
     {
         "Nombre": "Chandelure",
+        "Tipo": "Fantasma\/Fuego"
+    },
+            {
+        "Nombre": "Chandelure Mega",
         "Tipo": "Fantasma\/Fuego"
     },
     {
@@ -3119,6 +3139,10 @@
         "Nombre": "Chesnaught",
         "Tipo": "Planta\/Lucha"
     },
+            {
+        "Nombre": "Chesnaught Mega",
+        "Tipo": "Planta\/Lucha"
+    },
     {
         "Nombre": "Fennekin",
         "Tipo": "Fuego"
@@ -3131,6 +3155,10 @@
         "Nombre": "Delphox",
         "Tipo": "Fuego\/Psiquico"
     },
+            {
+        "Nombre": "Delphox Mega",
+        "Tipo": "Fuego\/Psiquico"
+    },
     {
         "Nombre": "Froakie",
         "Tipo": "Agua"
@@ -3141,6 +3169,10 @@
     },
     {
         "Nombre": "Greninja",
+        "Tipo": "Agua\/Siniestro"
+    },
+            {
+        "Nombre": "Greninja Mega",
         "Tipo": "Agua\/Siniestro"
     },
     {
@@ -3183,12 +3215,20 @@
         "Nombre": "Pyroar",
         "Tipo": "Fuego\/Normal"
     },
+            {
+        "Nombre": "Pyroar Mega",
+        "Tipo": "Fuego\/Normal"
+    },
     {
         "Nombre": "Flabébé",
         "Tipo": "Hada"
     },
     {
         "Nombre": "Floette",
+        "Tipo": "Hada"
+    },
+            {
+        "Nombre": "Floette Mega",
         "Tipo": "Hada"
     },
     {
@@ -3259,6 +3299,10 @@
         "Nombre": "Malamar",
         "Tipo": "Siniestro\/Psiquico"
     },
+            {
+        "Nombre": "Malamar Mega",
+        "Tipo": "Siniestro\/Psiquico"
+    },
     {
         "Nombre": "Binacle",
         "Tipo": "Roca\/Agua"
@@ -3267,12 +3311,20 @@
         "Nombre": "Barbaracle",
         "Tipo": "Roca\/Agua"
     },
+            {
+        "Nombre": "Barbaracle Mega",
+        "Tipo": "Roca\/Lucha"
+    },
     {
         "Nombre": "Skrelp",
         "Tipo": "Veneno\/Agua"
     },
     {
         "Nombre": "Dragalge",
+        "Tipo": "Veneno\/Dragon"
+    },
+            {
+        "Nombre": "Dragalge Mega",
         "Tipo": "Veneno\/Dragon"
     },
     {
@@ -3313,6 +3365,10 @@
     },
     {
         "Nombre": "Hawlucha",
+        "Tipo": "Lucha\/Volador"
+    },
+            {
+        "Nombre": "Hawlucha Mega",
         "Tipo": "Lucha\/Volador"
     },
     {
@@ -3393,6 +3449,10 @@
     },
     {
         "Nombre": "Zygarde",
+        "Tipo": "Dragon\/Tierra"
+    },
+            {
+        "Nombre": "Zygarde Mega",
         "Tipo": "Dragon\/Tierra"
     },
     {
@@ -3733,6 +3793,10 @@
     },
     {
         "Nombre": "Drampa",
+        "Tipo": "Normal\/Dragon"
+    },
+            {
+        "Nombre": "Drampa Mega",
         "Tipo": "Normal\/Dragon"
     },
     {
@@ -4105,6 +4169,10 @@
     },
     {
         "Nombre": "Falinks",
+        "Tipo": "Lucha"
+    },
+            {
+        "Nombre": "Falinks Mega",
         "Tipo": "Lucha"
     },
     {
