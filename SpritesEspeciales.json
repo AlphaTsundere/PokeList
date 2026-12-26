@@ -1226,12 +1226,24 @@
         "url.normal": "https://raw.githubusercontent.com/AlphaTsundere/sprites/refs/heads/ani-gen9/978-droopy.gif",
         "url.shiny": "https://raw.githubusercontent.com/AlphaTsundere/sprites/refs/heads/ani-shiny-gen9/978-droopy.gif"
     },
+     {
+        "clave": "tatsugiri-droopymega",
+        "nombreVisual": "Tatsugiri Mega (forma languida)",
+        "url.normal": "https://play.pokemonshowdown.com/sprites/ani/tatsugiri-droopymega.gif",
+        "url.shiny": "https://play.pokemonshowdown.com/sprites/ani-shiny/tatsugiri-droopymega.gif"
+    },
 
     {
         "clave": "tatsugiri-stretchy",
         "nombreVisual": "Tatsugiri (forma recta)",
         "url.normal": "https://raw.githubusercontent.com/AlphaTsundere/sprites/refs/heads/ani-gen9/978-stretchy.gif",
         "url.shiny": "https://raw.githubusercontent.com/AlphaTsundere/sprites/refs/heads/ani-shiny-gen9/978-stretchy.gif"
+    },
+         {
+        "clave": "tatsugiri-stretchymega",
+        "nombreVisual": "Tatsugiri Mega (forma recta)",
+        "url.normal": "https://play.pokemonshowdown.com/sprites/ani/tatsugiri-stretchymega.gif",
+        "url.shiny": "https://play.pokemonshowdown.com/sprites/ani-shiny/tatsugiri-stretchymega.gif"
     },
 
     {
