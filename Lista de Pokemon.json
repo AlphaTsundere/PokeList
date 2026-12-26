@@ -139,6 +139,14 @@
         "Nombre": "Raichu Alola",
         "Tipo": "Electrico\/Psiquico"
     },
+       {
+        "Nombre": "Raichu MegaX",
+        "Tipo": "Electrico"
+    },
+       {
+        "Nombre": "Raichu MegaY",
+        "Tipo": "Electrico"
+    },
     {
         "Nombre": "Sandshrew",
         "Tipo": "Tierra"
@@ -1783,6 +1791,10 @@
         "Nombre": "Chimecho",
         "Tipo": "Psiquico"
     },
+     {
+        "Nombre": "Chimecho Mega",
+        "Tipo": "Psiquico\/Acero"
+    },
     {
         "Nombre": "Absol",
         "Tipo": "Siniestro"
@@ -1790,6 +1802,10 @@
     {
         "Nombre": "Absol Mega",
         "Tipo": "Siniestro"
+    },
+    {
+        "Nombre": "Absol MegaZ",
+        "Tipo": "Siniestro\/Fantasma"
     },
     {
         "Nombre": "Wynaut",
@@ -1978,6 +1994,10 @@
     {
         "Nombre": "Staraptor",
         "Tipo": "Normal\/Volador"
+    },
+        {
+        "Nombre": "Staraptor Mega",
+        "Tipo": "Lucha\/Volador"
     },
     {
         "Nombre": "Bidoof",
@@ -2183,6 +2203,10 @@
         "Nombre": "Garchomp Mega",
         "Tipo": "Dragon\/Tierra"
     },
+        {
+        "Nombre": "Garchomp MegaZ",
+        "Tipo": "Dragon"
+    },
     {
         "Nombre": "Munchlax",
         "Tipo": "Normal"
@@ -2197,6 +2221,10 @@
     },
     {
         "Nombre": "Lucario Mega",
+        "Tipo": "Lucha\/Acero"
+    },
+        {
+        "Nombre": "Lucario MegaZ",
         "Tipo": "Lucha\/Acero"
     },
     {
@@ -2379,6 +2407,10 @@
         "Nombre": "Heatran",
         "Tipo": "Fuego\/Acero"
     },
+        {
+        "Nombre": "Heatran Mega",
+        "Tipo": "Fuego\/Acero"
+    },
     {
         "Nombre": "Regigigas",
         "Tipo": "Normal"
@@ -2401,6 +2433,10 @@
     },
     {
         "Nombre": "Darkrai",
+        "Tipo": "Siniestro"
+    },
+        {
+        "Nombre": "Darkrai Mega",
         "Tipo": "Siniestro"
     },
     {
@@ -3007,6 +3043,10 @@
         "Nombre": "Golurk",
         "Tipo": "Tierra\/Fantasma"
     },
+        {
+        "Nombre": "Golurk Mega",
+        "Tipo": "Tierra\/Fantasma"
+    },
     {
         "Nombre": "Pawniard",
         "Tipo": "Siniestro\/Acero"
@@ -3261,6 +3301,10 @@
     },
     {
         "Nombre": "Meowstic",
+        "Tipo": "Psiquico"
+    },
+        {
+        "Nombre": "Meowstic Mega",
         "Tipo": "Psiquico"
     },
     {
@@ -3555,6 +3599,10 @@
         "Nombre": "Crabominable",
         "Tipo": "Lucha\/Hielo"
     },
+        {
+        "Nombre": "Crabominable Mega",
+        "Tipo": "Lucha\/Hielo"
+    },
     {
         "Nombre": "Oricorio pompom",
         "Tipo": "Electrico\/Volador"
@@ -3678,6 +3726,10 @@
     {
         "Nombre": "Golisopod",
         "Tipo": "Bicho\/Agua"
+    },
+        {
+        "Nombre": "Golisopod Mega",
+        "Tipo": "Bicho\/Acero"
     },
     {
         "Nombre": "Sandygast",
@@ -3895,6 +3947,10 @@
         "Nombre": "Magearna",
         "Tipo": "Acero\/Hada"
     },
+        {
+        "Nombre": "Magearna Mega",
+        "Tipo": "Acero\/Hada"
+    },
     {
         "Nombre": "Marshadow",
         "Tipo": "Lucha\/Fantasma"
@@ -3917,6 +3973,10 @@
     },
     {
         "Nombre": "Zeraora",
+        "Tipo": "Electrico"
+    },
+        {
+        "Nombre": "Zeraora Mega",
         "Tipo": "Electrico"
     },
     {
@@ -4523,6 +4583,10 @@
         "Nombre": "Scovillain",
         "Tipo": "Planta\/Fuego"
     },
+        {
+        "Nombre": "Scovillain Mega",
+        "Tipo": "Planta\/Fuego"
+    },
     {
         "Nombre": "Rellor",
         "Tipo": "Bicho"
@@ -4595,6 +4659,10 @@
         "Nombre": "Glimmora",
         "Tipo": "Roca\/Veneno"
     },
+        {
+        "Nombre": "Glimmora Mega",
+        "Tipo": "Roca\/Veneno"
+    },
     {
         "Nombre": "Greavard",
         "Tipo": "Fantasma"
@@ -4625,6 +4693,10 @@
     },
     {
         "Nombre": "Tatsugiri",
+        "Tipo": "Dragon\/Agua"
+    },
+        {
+        "Nombre": "Tatsugiri Mega",
         "Tipo": "Dragon\/Agua"
     },
     {
@@ -4705,6 +4777,10 @@
     },
     {
         "Nombre": "Baxcalibur",
+        "Tipo": "Dragon\/Hielo"
+    },
+        {
+        "Nombre": "Baxcalibur Mega",
         "Tipo": "Dragon\/Hielo"
     },
     {
