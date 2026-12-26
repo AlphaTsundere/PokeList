@@ -533,17 +533,41 @@
         "Link Imagen": "https:\/\/raw.githubusercontent.com\/msikma\/pokesprite\/master\/items\/mega-stone\/venusaurite.png",
         "Imagen para Inventario": "[img]https:\/\/raw.githubusercontent.com\/msikma\/pokesprite\/master\/items\/mega-stone\/venusaurite.png[\/img]"
     },
-    {
-    "Nombre del Item": "Emboarita",
+{
+    "Nombre del Item": "Absolita Z",
     "Tipo del Item": "Equipables",
-    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Emboarita.png",
-    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Emboarita.png[/img]"
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Absolita%20Z.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Absolita%20Z.png[/img]"
 },
 {
-    "Nombre del Item": "Dragonitita",
+    "Nombre del Item": "Barbaraclita",
     "Tipo del Item": "Equipables",
-    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Dragonitita.png",
-    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Dragonitita.png[/img]"
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Barbaraclita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Barbaraclita.png[/img]"
+},
+{
+    "Nombre del Item": "Baxcaliburita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Baxcaliburita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Baxcaliburita.png[/img]"
+},
+{
+    "Nombre del Item": "Chandelurita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Chandelurita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Chandelurita.png[/img]"
+},
+{
+    "Nombre del Item": "Chesnaughtita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Chesnaughtita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Chesnaughtita.png[/img]"
+},
+{
+    "Nombre del Item": "Chimechita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Chimechita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Chimechita.png[/img]"
 },
 {
     "Nombre del Item": "Clefablita",
@@ -552,10 +576,76 @@
     "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Clefablita.png[/img]"
 },
 {
+    "Nombre del Item": "Crabominablita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Crabominablita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Crabominablita.png[/img]"
+},
+{
+    "Nombre del Item": "Darkrainita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Darkrainita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Darkrainita.png[/img]"
+},
+{
+    "Nombre del Item": "Delphoxita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Delphoxita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Delphoxita.png[/img]"
+},
+{
+    "Nombre del Item": "Dragalgita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Dragalgita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Dragalgita.png[/img]"
+},
+{
+    "Nombre del Item": "Dragonitita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Dragonitita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Dragonitita.png[/img]"
+},
+{
+    "Nombre del Item": "Drampanita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Drampanita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Drampanita.png[/img]"
+},
+{
+    "Nombre del Item": "Eelektrossita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Eelektrossita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Eelektrossita.png[/img]"
+},
+{
+    "Nombre del Item": "Emboarita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Emboarita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Emboarita.png[/img]"
+},
+{
+    "Nombre del Item": "Excadrillita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Excadrillita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Excadrillita.png[/img]"
+},
+{
+    "Nombre del Item": "Falinksita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Falinksita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Falinksita.png[/img]"
+},
+{
     "Nombre del Item": "Feraligatrita",
     "Tipo del Item": "Equipables",
     "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Feraligatrita.png",
     "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Feraligatrita.png[/img]"
+},
+{
+    "Nombre del Item": "Floettita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Floettita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Floettita.png[/img]"
 },
 {
     "Nombre del Item": "Froslassita",
@@ -564,10 +654,112 @@
     "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Froslassita.png[/img]"
 },
 {
+    "Nombre del Item": "Garchompita Z",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Garchompita%20Z.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Garchompita%20Z.png[/img]"
+},
+{
+    "Nombre del Item": "Glimmoranita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Glimmoranita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Glimmoranita.png[/img]"
+},
+{
+    "Nombre del Item": "Golisopodita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Golisopodita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Golisopodita.png[/img]"
+},
+{
+    "Nombre del Item": "Golurkita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Golurkita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Golurkita.png[/img]"
+},
+{
+    "Nombre del Item": "Greninjanita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Greninjanita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Greninjanita.png[/img]"
+},
+{
+    "Nombre del Item": "Hawluchanita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Hawluchanita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Hawluchanita.png[/img]"
+},
+{
+    "Nombre del Item": "Heatranita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Heatranita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Heatranita.png[/img]"
+},
+{
+    "Nombre del Item": "Lucarita Z",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Lucarita%20Z.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Lucarita%20Z.png[/img]"
+},
+{
+    "Nombre del Item": "Magearnita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Magearnita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Magearnita.png[/img]"
+},
+{
+    "Nombre del Item": "Malamarita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Malamarita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Malamarita.png[/img]"
+},
+{
     "Nombre del Item": "Meganiumita",
     "Tipo del Item": "Equipables",
     "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Meganiumita.png",
     "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Meganiumita.png[/img]"
+},
+{
+    "Nombre del Item": "Meowsticita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Meowsticita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Meowsticita.png[/img]"
+},
+{
+    "Nombre del Item": "Pyroarita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Pyroarita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Pyroarita.png[/img]"
+},
+{
+    "Nombre del Item": "Raichunita X",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Raichunita%20X.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Raichunita%20X.png[/img]"
+},
+{
+    "Nombre del Item": "Raichunita Y",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Raichunita%20Y.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Raichunita%20Y.png[/img]"
+},
+{
+    "Nombre del Item": "Scolipedita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Scolipedita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Scolipedita.png[/img]"
+},
+{
+    "Nombre del Item": "Scovillainita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Scovillainita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Scovillainita.png[/img]"
+},
+{
+    "Nombre del Item": "Scraftita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Scraftita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Scraftita.png[/img]"
 },
 {
     "Nombre del Item": "Skarmorita",
@@ -576,16 +768,40 @@
     "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Skarmorita.png[/img]"
 },
 {
+    "Nombre del Item": "Staraptorita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Staraptorita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Staraptorita.png[/img]"
+},
+{
     "Nombre del Item": "Starmita",
     "Tipo del Item": "Equipables",
     "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Starmita.png",
     "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Starmita.png[/img]"
 },
 {
+    "Nombre del Item": "Tatsugirita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Tatsugirita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Tatsugirita.png[/img]"
+},
+{
     "Nombre del Item": "Victreebelita",
     "Tipo del Item": "Equipables",
     "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Victreebelita.png",
     "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Victreebelita.png[/img]"
+},
+{
+    "Nombre del Item": "Zeraoranita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Zeraoranita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Zeraoranita.png[/img]"
+},
+{
+    "Nombre del Item": "Zygardita",
+    "Tipo del Item": "Equipables",
+    "Link Imagen": "https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Zygardita.png",
+    "Imagen para Inventario": "[img]https://raw.githubusercontent.com/PKAlparius/Dados/Inventario/Zygardita.png[/img]"
 },
     {
         "Nombre del Item": "Teralito Normal",
